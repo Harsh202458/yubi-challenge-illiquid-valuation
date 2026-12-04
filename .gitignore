@@ -9,9 +9,9 @@ wheels/
 # Virtual environments
 .venv
 
-output/
-output_local/
-data/
-build.log
+/output/
+/output_local/
+/data/
+/build.log
 .hypothesis/
 .pytest_cache/
