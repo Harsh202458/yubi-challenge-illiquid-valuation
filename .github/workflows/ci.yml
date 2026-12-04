@@ -1,0 +1,31 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.12"
+      - run: uv sync --frozen
+      - run: uv run pytest -q
+
+  one-command-run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: make run must finish in < 180 s from a clean clone
+        run: |
+          start=$(date +%s)
+          timeout 180 make run
+          echo "elapsed: $(( $(date +%s) - start ))s"
+          test -s output/marks.csv && test -s output/report.html && test -s output/metrics.json
+
+  submission-word-limit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          n=$(wc -w < SUBMISSION.md); echo "SUBMISSION.md words: $n"; test "$n" -le 800

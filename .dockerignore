@@ -1,0 +1,9 @@
+.venv
+.git
+.github
+output
+data
+.pytest_cache
+.hypothesis
+**/__pycache__
+*.md

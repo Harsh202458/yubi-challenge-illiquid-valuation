@@ -1,0 +1,28 @@
+[project]
+name = "illiquid-valuation"
+version = "0.1.0"
+description = "Point-in-time valuation of illiquid bonds with calibrated conformal uncertainty"
+authors = [
+    { name = "Harsh202458", email = "223114896+Harsh202458@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2,<3",
+    "pandas>=2.2",
+    "pydantic>=2.8",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.28",
+    "pytest>=9.2.0",
+    "pytest-benchmark>=5.3.1",
+    "quantlib>=1.44",
+]
