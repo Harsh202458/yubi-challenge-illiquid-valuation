@@ -1,8 +1,8 @@
 **Submission Header:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 **Candidate Name:** Harsh
 **Institution & Roll Identifier:** VIT | 23BCE11212
-**GitHub Repository Link:** <URL>
-**Target Commit Hash:** <SHA>
+**GitHub Repository Link:** https://github.com/Harsh202458/yubi-challenge-illiquid-valuation
+**Target Commit Hash:** 6714ed20b92fc336036e7385c19f3c99f985b9f8
 
 ## 1. Problem Definition
 Mark bonds that rarely or never trade, daily, from sparse, noisy, stale prints, with a confidence statement that is *provably* calibrated and stays calibrated through regime shifts.
